@@ -9,3 +9,15 @@
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/refint/Evasion.Sejours.dll
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/Evasion.Sejours.pdb
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Sejours/obj/Debug/net10.0/ref/Evasion.Sejours.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\bin\Debug\net10.0\Evasion.Sejours.deps.json
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\bin\Debug\net10.0\Evasion.Sejours.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\bin\Debug\net10.0\Evasion.Sejours.pdb
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\Evasion.Sejours.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\Evasion.Sejours.AssemblyInfoInputs.cache
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\Evasion.Sejours.AssemblyInfo.cs
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\Evasion.Sejours.csproj.CoreCompileInputs.cache
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\Evasion.Sejours.sourcelink.json
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\Evasion.Sejours.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\refint\Evasion.Sejours.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\Evasion.Sejours.pdb
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Sejours\obj\Debug\net10.0\ref\Evasion.Sejours.dll

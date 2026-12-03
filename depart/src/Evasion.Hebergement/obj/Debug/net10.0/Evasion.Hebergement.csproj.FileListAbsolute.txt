@@ -9,3 +9,15 @@
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/obj/Debug/net10.0/refint/Evasion.Hebergement.dll
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/obj/Debug/net10.0/Evasion.Hebergement.pdb
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/obj/Debug/net10.0/ref/Evasion.Hebergement.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\bin\Debug\net10.0\Evasion.Hebergement.deps.json
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\bin\Debug\net10.0\Evasion.Hebergement.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\bin\Debug\net10.0\Evasion.Hebergement.pdb
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\Evasion.Hebergement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\Evasion.Hebergement.AssemblyInfoInputs.cache
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\Evasion.Hebergement.AssemblyInfo.cs
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\Evasion.Hebergement.csproj.CoreCompileInputs.cache
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\Evasion.Hebergement.sourcelink.json
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\Evasion.Hebergement.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\refint\Evasion.Hebergement.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\Evasion.Hebergement.pdb
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Hebergement\obj\Debug\net10.0\ref\Evasion.Hebergement.dll

@@ -9,3 +9,15 @@
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Vols/obj/Debug/net10.0/refint/Evasion.Vols.dll
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Vols/obj/Debug/net10.0/Evasion.Vols.pdb
 /Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Vols/obj/Debug/net10.0/ref/Evasion.Vols.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\bin\Debug\net10.0\Evasion.Vols.deps.json
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\bin\Debug\net10.0\Evasion.Vols.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\bin\Debug\net10.0\Evasion.Vols.pdb
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\Evasion.Vols.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\Evasion.Vols.AssemblyInfoInputs.cache
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\Evasion.Vols.AssemblyInfo.cs
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\Evasion.Vols.csproj.CoreCompileInputs.cache
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\Evasion.Vols.sourcelink.json
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\Evasion.Vols.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\refint\Evasion.Vols.dll
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\Evasion.Vols.pdb
+C:\Users\maxim\source\repos\C#Eval\depart\src\Evasion.Vols\obj\Debug\net10.0\ref\Evasion.Vols.dll

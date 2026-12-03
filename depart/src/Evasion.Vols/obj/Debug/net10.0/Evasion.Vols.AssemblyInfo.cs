@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Evasion.Vols")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b80f257de7985546bd556a22d1094cfa68911f52")]
 [assembly: System.Reflection.AssemblyProductAttribute("Evasion.Vols")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Evasion.Vols")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
