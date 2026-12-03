@@ -1,25 +1,31 @@
 {
   "format": 1,
   "restore": {
-    "/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/Evasion.Hebergement.csproj": {}
+    "C:\\Users\\maxim\\source\\repos\\C#Eval\\depart\\src\\Evasion.Hebergement\\Evasion.Hebergement.csproj": {}
   },
   "projects": {
-    "/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/Evasion.Hebergement.csproj": {
+    "C:\\Users\\maxim\\source\\repos\\C#Eval\\depart\\src\\Evasion.Hebergement\\Evasion.Hebergement.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/Evasion.Hebergement.csproj",
+        "projectUniqueName": "C:\\Users\\maxim\\source\\repos\\C#Eval\\depart\\src\\Evasion.Hebergement\\Evasion.Hebergement.csproj",
         "projectName": "Evasion.Hebergement",
-        "projectPath": "/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/Evasion.Hebergement.csproj",
-        "packagesPath": "/Users/mounir/.nuget/packages/",
-        "outputPath": "/Users/mounir/Formations/ISITECH/2026-2027/ESI4D/Design_patterns/devoir/depart/src/Evasion.Hebergement/obj/",
+        "projectPath": "C:\\Users\\maxim\\source\\repos\\C#Eval\\depart\\src\\Evasion.Hebergement\\Evasion.Hebergement.csproj",
+        "packagesPath": "C:\\Users\\maxim\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\maxim\\source\\repos\\C#Eval\\depart\\src\\Evasion.Hebergement\\obj\\",
         "projectStyle": "PackageReference",
+        "fallbackFolders": [
+          "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
+        ],
         "configFilePaths": [
-          "/Users/mounir/.nuget/NuGet/NuGet.Config"
+          "C:\\Users\\maxim\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
+          "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
         "originalTargetFrameworks": [
           "net10.0"
         ],
         "sources": {
+          "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
           "https://api.nuget.org/v3/index.json": {}
         },
         "frameworks": {
@@ -61,7 +67,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "/Users/mounir/.local/share/mise/dotnet-root/sdk/10.0.404/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
